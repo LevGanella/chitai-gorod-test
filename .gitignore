@@ -3,4 +3,3 @@ target/
 *.iml
 .idea/
 .DS_Store
-screenshots/*.png
